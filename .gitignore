@@ -1,0 +1,9 @@
+# Build output
+bin/
+obj/
+/out/
+/out-vm/
+
+# Visual Studio and per-user files
+.vs/
+*.user

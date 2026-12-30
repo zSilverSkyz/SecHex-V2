@@ -1,3 +1,4 @@
+// Added by zSilverSkyz on 2026-12-30 to a modified version of SecHex-Spoofy by SecHex. Licensed under GPL v2.
 using System.Diagnostics;
 using System.Globalization;
 using System.Text;

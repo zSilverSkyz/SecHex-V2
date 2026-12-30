@@ -1,4 +1,5 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Modified by zSilverSkyz on 2026-12-30. Based on SecHex-Spoofy by SecHex. Licensed under GPL v2. -->
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>

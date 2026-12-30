@@ -1,4 +1,5 @@
-﻿namespace SecHex_GUI
+﻿// Modified by zSilverSkyz on 2026-12-30. Based on SecHex-Spoofy by SecHex. Licensed under GPL v2.
+namespace SecHex_GUI
 {
     partial class Spoofy
     {

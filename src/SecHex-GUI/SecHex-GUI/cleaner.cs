@@ -1,4 +1,5 @@
-﻿using Microsoft.Win32;
+﻿// Modified by zSilverSkyz on 2026-12-30. Based on SecHex-Spoofy by SecHex. Licensed under GPL v2.
+using Microsoft.Win32;
 using Siticone.Desktop.UI.WinForms;
 using System.Diagnostics;
 using System.Drawing.Drawing2D;
