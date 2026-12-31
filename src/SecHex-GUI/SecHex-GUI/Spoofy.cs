@@ -878,6 +878,27 @@ namespace SecHex_GUI
             }
         }
 
+        private async void tpmInfo_Click(object sender, EventArgs e)
+        {
+            tpmInfo.Enabled = false;
+            try
+            {
+                string report = await Task.Run(TpmDiagnostics.BuildReport);
+                if (!IsDisposed)
+                    MessageBox.Show(this, report, "TPM Diagnostics (Read-only)", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception ex)
+            {
+                if (!IsDisposed)
+                    MessageBox.Show(this, "Could not read TPM information: " + ex.Message, "TPM Diagnostics (Read-only)", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            finally
+            {
+                if (!IsDisposed)
+                    tpmInfo.Enabled = true;
+            }
+        }
+
 
         // Shows one message at a time, in the order they were reported.
         private readonly SemaphoreSlim notificationTurn = new SemaphoreSlim(1, 1);

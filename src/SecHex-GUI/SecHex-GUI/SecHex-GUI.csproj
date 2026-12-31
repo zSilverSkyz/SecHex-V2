@@ -11,7 +11,7 @@
     <Company>SecHex</Company>
     <Product>SecHex</Product>
     <Authors>Spoofy</Authors>
-    <Version>2.0.0</Version>
+    <Version>2.1.0</Version>
     <ApplicationIcon>settings.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>

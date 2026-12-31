@@ -1,4 +1,4 @@
-﻿// Modified by zSilverSkyz on 2026-12-30. Based on SecHex-Spoofy by SecHex. Licensed under GPL v2.
+// Modified by zSilverSkyz on 2026-12-30. Based on SecHex-Spoofy by SecHex. Licensed under GPL v2.
 namespace SecHex_GUI
 {
     partial class Spoofy
@@ -47,6 +47,7 @@ namespace SecHex_GUI
             lgbt = new MetroFramework.Controls.MetroCheckBox();
             BIOSReleaseDate = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             MachineId = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            tpmInfo = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             label1 = new Label();
             SuspendLayout();
             // 
@@ -342,7 +343,7 @@ namespace SecHex_GUI
             // systemcleaner
             // 
             systemcleaner.AutoSize = true;
-            systemcleaner.Location = new Point(12, 343);
+            systemcleaner.Location = new Point(12, 382);
             systemcleaner.Name = "systemcleaner";
             systemcleaner.Size = new Size(234, 15);
             systemcleaner.Style = MetroFramework.MetroColorStyle.Magenta;
@@ -355,7 +356,7 @@ namespace SecHex_GUI
             // logwind
             // 
             logwind.AutoSize = true;
-            logwind.Location = new Point(12, 364);
+            logwind.Location = new Point(12, 403);
             logwind.Name = "logwind";
             logwind.Size = new Size(93, 15);
             logwind.Style = MetroFramework.MetroColorStyle.Magenta;
@@ -368,7 +369,7 @@ namespace SecHex_GUI
             // lgbt
             // 
             lgbt.AutoSize = true;
-            lgbt.Location = new Point(12, 385);
+            lgbt.Location = new Point(12, 424);
             lgbt.Name = "lgbt";
             lgbt.Size = new Size(100, 15);
             lgbt.Style = MetroFramework.MetroColorStyle.Magenta;
@@ -427,11 +428,35 @@ namespace SecHex_GUI
             MachineId.Text = "Machine ID";
             MachineId.Click += MachineId_Click;
             // 
+            // tpmInfo
+            // 
+            tpmInfo.Animated = true;
+            tpmInfo.AutoRoundedCorners = true;
+            tpmInfo.BackColor = Color.Transparent;
+            tpmInfo.BorderColor = Color.White;
+            tpmInfo.BorderRadius = 15;
+            tpmInfo.BorderThickness = 1;
+            tpmInfo.CustomBorderColor = Color.Transparent;
+            tpmInfo.DisabledState.BorderColor = Color.DarkGray;
+            tpmInfo.DisabledState.CustomBorderColor = Color.DarkGray;
+            tpmInfo.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            tpmInfo.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            tpmInfo.FillColor = Color.Transparent;
+            tpmInfo.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
+            tpmInfo.ForeColor = Color.White;
+            tpmInfo.Location = new Point(12, 311);
+            tpmInfo.Name = "tpmInfo";
+            tpmInfo.PressedDepth = 60;
+            tpmInfo.Size = new Size(483, 32);
+            tpmInfo.TabIndex = 39;
+            tpmInfo.Text = "TPM Info (Read-only)";
+            tpmInfo.Click += tpmInfo_Click;
+            // 
             // label1
             // 
             label1.AutoSize = false;
             label1.ForeColor = Color.FromArgb(192, 0, 192);
-            label1.Location = new Point(12, 310);
+            label1.Location = new Point(12, 349);
             label1.Name = "label1";
             label1.Size = new Size(610, 31);
             label1.TabIndex = 38;
@@ -441,7 +466,7 @@ namespace SecHex_GUI
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(17, 17, 17);
-            ClientSize = new Size(634, 423);
+            ClientSize = new Size(634, 462);
             Controls.Add(label1);
             Controls.Add(MachineId);
             Controls.Add(BIOSReleaseDate);
@@ -450,6 +475,7 @@ namespace SecHex_GUI
             Controls.Add(systemcleaner);
             Controls.Add(backup);
             Controls.Add(product);
+            Controls.Add(tpmInfo);
             Controls.Add(spoofall);
             Controls.Add(req);
             Controls.Add(sm);
@@ -465,7 +491,7 @@ namespace SecHex_GUI
             Resizable = false;
             ShadowType = MetroFormShadowType.DropShadow;
             Style = MetroFramework.MetroColorStyle.Magenta;
-            Text = "SecHex v2.0";
+            Text = "SecHex v2.1";
             Theme = MetroFramework.MetroThemeStyle.Dark;
             Load += Form1_Load;
             ResumeLayout(false);
@@ -490,6 +516,7 @@ namespace SecHex_GUI
         private MetroFramework.Controls.MetroCheckBox lgbt;
         private Siticone.Desktop.UI.WinForms.SiticoneButton BIOSReleaseDate;
         private Siticone.Desktop.UI.WinForms.SiticoneButton MachineId;
+        private Siticone.Desktop.UI.WinForms.SiticoneButton tpmInfo;
         private Label label1;
     }
 }

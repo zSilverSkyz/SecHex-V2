@@ -565,7 +565,7 @@ namespace SecHex_GUI
 
         private void ShowNotification(string message, NotificationType type)
         {
-            MessageBox.Show(message, "SecHex v2.0", MessageBoxButtons.OK, GetNotificationIcon(type));
+            MessageBox.Show(message, "SecHex v2.1", MessageBoxButtons.OK, GetNotificationIcon(type));
         }
         private MessageBoxIcon GetNotificationIcon(NotificationType type)
         {
